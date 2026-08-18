@@ -1,0 +1,42 @@
+                                                  Age >= 18 (checkAge)
+
+  Obs   patid
+    1  P00001
+    2  P00002
+    3  P00003
+    4  P00004
+    5  P00005
+    6  P00006
+    7  P00007
+    8  P00008
+    9  P00009
+
+                                               Prior MI, ICD-9 (checkDx)
+
+  Obs   patid
+    1  P00001
+    2  P00002
+
+                                             Prior PCI, CPT/HCPCS (checkPx)
+
+  Obs   patid
+    1  P00005
+    2  P00006
+
+                                               Warfarin by NDC (checkNDC)
+
+  Obs   patid
+    1  P00008
+    2  P00009
+
+                                           Warfarin by RxNorm CUI (checkCUI)
+
+  Obs   patid
+    1  P00001
+    2  P00010
+
+                                           Creatinine >= 1.5 mg/dL (checkLab)
+
+  Obs   patid
+    1  P00002
+

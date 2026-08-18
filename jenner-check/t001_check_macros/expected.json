@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T23:38:42Z",
+  "_captured_run_id": "r_bca012a86af04fac820689e50c023500",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table eligAge18 created.",
+    "NOTE: Table eligPriorMI_I9 created.",
+    "NOTE: Table eligPriorPCI_C4HC created.",
+    "NOTE: Table medWarfarin_NDC created.",
+    "NOTE: Table medWarfarin_CUI created."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

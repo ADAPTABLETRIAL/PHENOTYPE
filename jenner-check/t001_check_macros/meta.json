@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_check_macros",
+  "source_file": "adaptable_phenotype_cdm.sas",
+  "source_blob_sha": "4363d2af61e36149c24f65c35d84c541128fe306",
+  "source_commit": "9ea7be43637e3243cb0ae432fa7c3a04376865e8",
+  "notes": "checkAge/checkDx/checkPx/checkNDC/checkCUI/checkLab -- the six reusable CDM-selection macros from adaptable_phenotype_cdm.sas -- copied verbatim (lines 349-466) and exercised with one representative caller per macro, mirroring the argument patterns %main uses. Repo ships no sample data (real runs hit a live PCORnet CDM datamart via libname cdm), so a small synthetic CDM v3.0 table set (demographic/diagnosis/procedures/dispensing/prescribing/lab_result_cm, 10 fake patients) was built in autoexec.sas using real ICD-9/ICD-10/CPT/NDC/RxNorm codes lifted from this repo's own %let code lists. No real patient data used or available anywhere in this repo."
+}
